@@ -1,2 +1,4 @@
-# Quant-Analyst-01-Performance-Attribution
-Portfolio return attribution and reconciliation.
+# Performance and factor attribution
+Compare five published US industry research portfolios across January 2010–December 2024 using the [Kenneth R. French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html). Included: geometric annual return, annualized monthly volatility, peak-to-trough drawdown from month-end NAV, and a full-sample excess-return fit with market, size and value factors. Twelve times the monthly average risk-free rate, factor contributions, intercept and mean residual reconcile to the arithmetic annualized raw return. They are not compounded attribution. The fitted R² is in-sample, not evidence of predictive power. No trading fees, taxes, portfolio implementability or client performance inferred.
+
+Use Python 3.10+; `python run.py --test` rebuilds reports offline from the aggregate snapshot. `python -m pip install -r requirements.txt` and `python run.py --refresh --test` fetch both original provider archives and rerun the fit. The regression covers 180 observations for each portfolio and R² ranges from 0.635 to 0.939. Only aggregated model outputs are distributed; original returns and factor history are downloaded from the provider on replay. Publication vintages may revise historical inputs.

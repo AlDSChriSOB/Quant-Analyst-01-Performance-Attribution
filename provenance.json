@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip",
+      "sha256": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618"
+    },
+    {
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/5_Industry_Portfolios_CSV.zip",
+      "sha256": "670f7f8db81fb7668564f4bffbe6261e334efc97277f11b3dba15060e8f4a3ad"
+    }
+  ],
+  "findings": {
+    "research_portfolios": 5,
+    "months_per_portfolio": 180,
+    "model_r_squared_range": [
+      0.635,
+      0.939
+    ],
+    "attribution_identity": "Reconciled for every portfolio"
+  },
+  "limitations": "Five published US industry research portfolios, monthly value-weighted returns, January 2010\u2013December 2024. No live portfolios, costs, taxes, investability claim or forecast. Model terms are arithmetic annualized percentage-point contributions, not compounded contributions. The source vintage can revise history."
+}
